@@ -1,11 +1,11 @@
 {
   "files": {
     "main.css": "/NANNOTES/static/css/main.8b587e8f.css",
-    "main.js": "/NANNOTES/static/js/main.4067823f.js",
+    "main.js": "/NANNOTES/static/js/main.fb0fd0c1.js",
     "index.html": "/NANNOTES/index.html"
   },
   "entrypoints": [
     "static/css/main.8b587e8f.css",
-    "static/js/main.4067823f.js"
+    "static/js/main.fb0fd0c1.js"
   ]
 }
