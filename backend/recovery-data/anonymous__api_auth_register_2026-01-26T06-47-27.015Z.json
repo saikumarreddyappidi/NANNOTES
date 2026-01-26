@@ -1,0 +1,16 @@
+{
+  "method": "POST",
+  "url": "/api/auth/register",
+  "body": {
+    "registrationNumber": "9099",
+    "password": "Prabkal@99",
+    "confirmPassword": "Prabkal@99",
+    "role": "student",
+    "year": "2",
+    "semester": "2",
+    "course": "b-tech",
+    "subject": ""
+  },
+  "userId": "anonymous",
+  "timestamp": "2026-01-26T06:47:27.015Z"
+}

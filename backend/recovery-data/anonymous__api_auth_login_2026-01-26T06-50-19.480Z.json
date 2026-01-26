@@ -1,0 +1,10 @@
+{
+  "method": "POST",
+  "url": "/api/auth/login",
+  "body": {
+    "registrationNumber": "9099",
+    "password": "Prabkal@99"
+  },
+  "userId": "anonymous",
+  "timestamp": "2026-01-26T06:50:19.480Z"
+}

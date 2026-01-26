@@ -1,0 +1,10 @@
+{
+  "method": "PUT",
+  "url": "/api/files/69770e7fa34c5289f9ee5615",
+  "body": {
+    "annotations": [],
+    "isShared": true
+  },
+  "userId": "anonymous",
+  "timestamp": "2026-01-26T06:49:44.498Z"
+}

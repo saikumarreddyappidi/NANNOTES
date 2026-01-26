@@ -1,0 +1,14 @@
+{
+  "method": "POST",
+  "url": "/api/forum/questions",
+  "body": {
+    "title": "s1",
+    "content": "ttps://saikumarreddyappidi.github.io/NANNOTES/",
+    "tags": [
+      "s1"
+    ],
+    "teacherCode": "TCUUPTLE"
+  },
+  "userId": "anonymous",
+  "timestamp": "2026-01-26T06:51:06.452Z"
+}
