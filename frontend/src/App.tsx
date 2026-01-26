@@ -54,7 +54,7 @@ const App: React.FC = () => {
   return (
     <Provider store={store}>
       <SentryErrorBoundary>
-        <Router>
+        <Router basename="/NANNOTES">
           <div className="App">
             <AppRoutes />
             <ToastContainer
