@@ -172,13 +172,21 @@ const ForumPage: React.FC = () => {
     <div className="container mx-auto p-4">
       <div className="flex justify-between items-center mb-4">
         <h1 className="text-3xl font-bold">Discussion Forum</h1>
-        <button
-          type="button"
-          className="rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-500"
-          onClick={() => setShowForm((prev) => !prev)}
-        >
-          {showForm ? 'Cancel' : 'Ask a Question'}
-        </button>
+        <div className="flex flex-wrap gap-2">
+          <Link
+            to="/dashboard/forum/quizzes"
+            className="rounded-md border border-violet-300 bg-violet-50 px-4 py-2 text-sm font-medium text-violet-800 hover:bg-violet-100"
+          >
+            AI Quizzes
+          </Link>
+          <button
+            type="button"
+            className="rounded-md bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-500"
+            onClick={() => setShowForm((prev) => !prev)}
+          >
+            {showForm ? 'Cancel' : 'Ask a Question'}
+          </button>
+        </div>
       </div>
 
       {showForm && (

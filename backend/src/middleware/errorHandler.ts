@@ -23,7 +23,8 @@ export const errorHandler = (err: any, req: any, res: any, next: any) => {
     error = { message, statusCode: 400 };
   }
 
-  res.status(error.statusCode || 500).json({
+  const statusCode = error.statusCode || (res.statusCode !== 200 ? res.statusCode : 500);
+  res.status(statusCode).json({
     success: false,
     error: error.message || 'Server Error'
   });

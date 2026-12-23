@@ -56,12 +56,24 @@ PORT=5003
 MONGODB_URI=mongodb://localhost:27017/nannotes
 JWT_SECRET=your-super-secret-jwt-key
 JWT_EXPIRE=7d
+GEMINI_API_KEY=your-gemini-api-key
+GEMINI_MODEL=gemini-3.8-flash
 AWS_ACCESS_KEY_ID=your-aws-access-key
 AWS_SECRET_ACCESS_KEY=your-aws-secret-key
 AWS_REGION=us-east-1
 AWS_S3_BUCKET=nannotes-uploads
 CORS_ORIGIN=http://localhost:3000
 ```
+
+Forum reply suggestions and quiz generation use Gemini from the backend. Keep
+`GEMINI_API_KEY` in the backend `.env` file or deployment environment, never in
+frontend code. The AI provider receives the forum text or quiz topic when a
+teacher/student requests generation.
+
+Teachers can generate ten multiple-choice questions for a topic, edit the draft,
+and publish it to students connected through their teacher code. Students get one
+attempt and see their score; staff see each student's registration number and
+score. Students do not receive the correct answers from the API.
 
 ## 🔑 Password Policy
 
